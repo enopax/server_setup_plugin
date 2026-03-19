@@ -1,0 +1,26 @@
+{
+  "name": "server-setup",
+  "description": "Git-managed server configuration for Docker apps with Caddy reverse proxy",
+  "owner": {
+    "name": "Enopax",
+    "url": "https://github.com/enopax"
+  },
+  "plugins": [
+    {
+      "name": "server-setup",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/enopax/server_setup_plugin.git"
+      },
+      "description": "Create and manage git-deployed Docker servers with Caddy reverse proxy",
+      "version": "1.0.0",
+      "author": {
+        "name": "Enopax",
+        "url": "https://github.com/enopax"
+      },
+      "repository": "https://github.com/enopax/server_setup_plugin",
+      "license": "MIT",
+      "keywords": ["server", "docker", "caddy", "deploy", "infrastructure"]
+    }
+  ]
+}
